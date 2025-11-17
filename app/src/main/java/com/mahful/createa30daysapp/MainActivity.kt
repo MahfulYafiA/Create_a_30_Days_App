@@ -44,183 +44,183 @@ data class WellnessTask(
 val wellnessTasks = listOf(
     WellnessTask(
         day = 1,
-        title = "BUNGA EDELWIS",
-        description = "Edelweiss is a rare alpine flower known as the “eternal flower” because it can survive harsh mountain conditions. With its soft white-yellow petals, it symbolizes purity, eternal love, and resilience. Edelweiss grows at high altitudes and is protected due to its rarity.",
-        imageRes = R.drawable.edelwis
+        title = "ANGKAT BESI",
+        description = "Weightlifting is a strength-based sport in which athletes lift a weighted barbell in two main movements: the snatch and the clean and jerk. This sport requires a combination of power, technique, balance, and flexibility. Competitors are grouped by weight class, and the goal is to lift the maximum weight possible. Weightlifting is also an Olympic sport and is known for building full-body strength and explosive power.",
+        imageRes = R.drawable.angkatbesi
     ),
     WellnessTask(
         day = 2,
-        title = "BUNGA SAKURA",
-        description = "Sakura, or cherry blossoms, are delicate pink-white flowers that bloom in spring. They symbolize beauty, renewal, and the fleeting nature of life. Sakura trees create stunning scenery when in full bloom and are celebrated in many cultures, especially in Japan.",
-        imageRes = R.drawable.sakura
+        title = "ATLETIK LATI",
+        description = "Running in athletics is a competitive sport that focuses on speed, endurance, and technique. It includes various events such as sprints, middle-distance, and long-distance races. Athletes compete on a track, aiming to finish the set distance in the fastest time. Running requires strong physical conditioning, proper form, and strategic pacing. It is one of the core events in athletics and is featured in major international competitions like the Olympics.",
+        imageRes = R.drawable.atletiklari
     ),
     WellnessTask(
         day = 3,
-        title = "BUNGA MAWAR",
-        description = "Roses are classic, fragrant flowers known for their soft layered petals and vibrant colors. They symbolize love, passion, and elegance. As one of the most popular ornamental flowers, roses are often used in gardens, celebrations, and gifts to express deep emotions.",
-        imageRes = R.drawable.mawar
+        title = "BALAP MOTOR",
+        description = "Motorcycle racing is a high-speed motorsport in which riders compete on motorcycles over a set track or course. The sport requires excellent control, fast reflexes, and strong technical skills to handle sharp turns and high speeds. Races can take place on paved circuits (road racing), dirt tracks (motocross), or off-road routes. Motorcycle racing is known for its excitement, precision, and intense competition.",
+        imageRes = R.drawable.balapmotor
     ),
     WellnessTask(
         day = 4,
-        title = "BUNGA MELATI",
-        description = "Jasmine is a small white flower known for its sweet, calming fragrance. It symbolizes purity, sincerity, and elegance. Often used in ceremonies, perfumes, and traditional decorations, jasmine is cherished for its simple yet timeless beauty.",
-        imageRes = R.drawable.melati
+        title = "BASEBALL",
+        description = "Baseball is a team sport played between two teams of nine players. The game involves hitting a pitched ball with a bat and running around four bases to score points called runs. One team plays offense by batting, while the other team plays defense by pitching and fielding the ball. Baseball requires skill, strategy, speed, and coordination. It is especially popular in countries like the United States, Japan, and South Korea.",
+        imageRes = R.drawable.baseball
     ),
     WellnessTask(
         day = 5,
-        title = "BUNGA ANGGREK",
-        description = "Orchids are exotic flowers known for their unique shapes, vibrant colors, and long-lasting blooms. They symbolize beauty, luxury, and strength. As one of the largest flower families, orchids are highly valued in gardens and indoor decorations for their elegant and diverse appearance.",
-        imageRes = R.drawable.anggrek
+        title = "BASKET 3X3",
+        description = "3x3 basketball is a fast-paced variation of basketball played by two teams of three players on a half-court. The game emphasizes speed, teamwork, and quick decision-making. Points are scored by shooting inside the arc (1 point) or beyond the arc (2 points). Matches are short and intense, making 3x3 basketball exciting to watch and play. It is officially recognized as an Olympic sport.",
+        imageRes = R.drawable.basket3x3
     ),
     WellnessTask(
         day = 6,
-        title = "BUNGA TULIP",
-        description = "Tulips are elegant spring flowers with smooth, cup-shaped petals and bright colors. They symbolize love, grace, and new beginnings. Widely grown in gardens and fields, especially in the Netherlands, tulips are admired for their simple yet striking beauty.",
-        imageRes = R.drawable.tulip
+        title = "BERSEPEDA",
+        description = "Cycling is a sport that involves riding a bicycle over various distances and terrains. It can take place on roads, tracks, or off-road trails. The sport requires endurance, speed, balance, and strong leg power. Cycling includes different disciplines such as road racing, track cycling, mountain biking, and BMX. It is popular worldwide for both competition and fitness.",
+        imageRes = R.drawable.bersepeda
     ),
     WellnessTask(
         day = 7,
-        title = "BUNGA MATAHARI",
-        description = "Sunflowers are bright, large flowers known for their golden petals and ability to turn toward the sun. They symbolize happiness, warmth, and positivity. With their tall stems and radiant appearance, sunflowers are admired for bringing energy and cheer to any landscape.",
-        imageRes = R.drawable.matahari
+        title = "BOLA BASKET",
+        description = "Basketball is a team sport played between two teams of five players each. The objective is to score points by shooting a ball through the opponent’s hoop while defending your own. The game requires skills like dribbling, passing, shooting, teamwork, and agility. Basketball is played indoors or outdoors and is popular worldwide, including in the Olympics and professional leagues like the NBA.",
+        imageRes = R.drawable.bolabasket
     ),
     WellnessTask(
         day = 8,
-        title = "BUNGA LAVENDER",
-        description = "Lavender is a purple flowering herb known for its soothing fragrance and calming effect. It symbolizes tranquility, purity, and healing. Often used in aromatherapy, perfumes, and decorations, lavender is cherished for both its beauty and relaxing scent.",
-        imageRes = R.drawable.lavender
+        title = "BOLA VOLI",
+        description = "Volleyball is a team sport played by two teams, usually with six players each, separated by a net. The objective is to send the ball over the net and make it touch the opponent’s court while preventing the ball from touching your own. The game requires skills like serving, passing, setting, spiking, and blocking, as well as teamwork and agility. Volleyball is played both indoors and on the beach (beach volleyball) and is an Olympic sport.",
+        imageRes = R.drawable.bolavoli
     ),
     WellnessTask(
         day = 9,
-        title = "BUNGA DAISY",
-        description = "Daisies are simple, cheerful flowers with white petals and a bright yellow center. They symbolize innocence, purity, and new beginnings. Common in gardens and fields, daisies are loved for their fresh, charming, and timeless appearance.",
-        imageRes = R.drawable.daisy
+        title = "BULU TANGKIS",
+        description = "Badminton is a racket sport played by either two players (singles) or four players (doubles). The objective is to hit a shuttlecock over the net so that it lands in the opponent’s court, while preventing it from landing in your own court. The game requires speed, agility, precision, and quick reflexes. Badminton is played both recreationally and competitively, and it is an Olympic sport.",
+        imageRes = R.drawable.bulutangkis
     ),
     WellnessTask(
         day = 10,
-        title = "BUNGA ANYELIR",
-        description = "Carnations are delicate flowers with ruffled petals and a wide range of colors. They symbolize admiration, love, and gratitude. Often used in bouquets and ceremonies, carnations are cherished for their long-lasting beauty and pleasant fragrance.",
-        imageRes = R.drawable.anyelir
+        title = "DAYUNG",
+        description = "Rowing is a water sport in which athletes propel a boat using oars. It can be done individually or in teams, with races held over set distances on rivers, lakes, or artificial courses. Rowing requires strength, endurance, coordination, and teamwork. It is both a competitive and recreational sport and is featured in the Olympic Games.",
+        imageRes = R.drawable.dayung
     ),
     WellnessTask(
         day = 11,
-        title = "BUNGA KAMBOJA",
-        description = "Frangipani, or kamboja, is a tropical flower known for its soft, waxy petals and sweet fragrance. It symbolizes grace, devotion, and serenity. Often found in warm climates, frangipani is admired for its elegant beauty and calming scent.",
-        imageRes = R.drawable.kamboja
+        title = "FUTSAL",
+        description = "Futsal is a fast-paced indoor version of soccer, played by two teams of five players each, including a goalkeeper. The game is played on a smaller, hard court with a smaller, low-bounce ball. Futsal emphasizes quick passing, ball control, agility, and teamwork. It is popular worldwide and is often used to develop skills for outdoor soccer.",
+        imageRes = R.drawable.futsal
     ),
     WellnessTask(
         day = 12,
-        title = "BUNGA SERUNI",
-        description = "Chrysanthemums, or seruni, are vibrant flowers with layered petals and many color varieties. They symbolize longevity, joy, and optimism. Commonly used in gardens and floral arrangements, chrysanthemums are admired for their rich colors and lasting beauty.",
-        imageRes = R.drawable.seruni
+        title = "GULAT",
+        description = "Wrestling is a combat sport in which two competitors try to gain control over each other using holds, throws, and grappling techniques. The objective is to pin the opponent or score points through various moves. Wrestling requires strength, technique, agility, and endurance. It is a traditional sport practiced worldwide and is also an Olympic sport.",
+        imageRes = R.drawable.gulat
     ),
     WellnessTask(
         day = 13,
-        title = "BUNGA DAHLIA",
-        description = "Dahlias are striking flowers with bold, layered petals arranged in intricate patterns. They symbolize elegance, creativity, and inner strength. Known for their wide range of colors and shapes, dahlias are popular in gardens and bouquets for their dramatic and vibrant appearance.",
-        imageRes = R.drawable.dahlia
+        title = "GYMNASTICS",
+        description = "Gymnastics is a sport that involves performing exercises requiring strength, flexibility, balance, and coordination. It includes events such as floor exercises, vault, uneven bars, and balance beam for artistic gymnastics, as well as rhythmic and acrobatic gymnastics. Gymnasts are judged on their skill, precision, and artistic performance. It is an Olympic sport and promotes overall physical fitness.",
+        imageRes = R.drawable.gymnastics
     ),
     WellnessTask(
         day = 14,
-        title = "BUNGA TERATAI",
-        description = "The lotus is a graceful water flower that rises beautifully above the pond’s surface. It symbolizes purity, enlightenment, and resilience. Known for its calm elegance, the lotus is admired for blooming clean and bright even in muddy waters.",
-        imageRes = R.drawable.teratai
+        title = "KARATE",
+        description = "Karate is a martial art and combat sport that focuses on striking techniques such as punches, kicks, knee strikes, and elbow strikes. It emphasizes discipline, self-control, agility, and precision. Karate practitioners, called karatekas, also learn defensive techniques and kata (pre-arranged forms). Karate is practiced worldwide for self-defense, fitness, and competition, and it is included in the Olympic Games.",
+        imageRes = R.drawable.karate
     ),
     WellnessTask(
         day = 15,
-        title = "BUNGA PEONY",
-        description = "Peonies are lush, fragrant flowers with large, soft petals that bloom in vibrant colors. They symbolize romance, prosperity, and good fortune. Loved for their full, elegant appearance, peonies are popular in gardens and bouquets alike.",
-        imageRes = R.drawable.peony
+        title = "LEMPAR CAKRAM",
+        description = "Discus throw is a track and field event in which athletes throw a heavy, flat, circular disc as far as possible. The throw requires a combination of strength, technique, balance, and coordination. Competitors spin in a circle to gain momentum before releasing the discus. It is an Olympic sport and is part of athletics competitions worldwide.",
+        imageRes = R.drawable.lemparcakram
     ),
     WellnessTask(
         day = 16,
-        title = "BUNGA LILY",
-        description = "Lilies are elegant flowers with large, trumpet-shaped petals and a sweet fragrance. They symbolize purity, renewal, and devotion. Available in many colors and varieties, lilies are widely used in gardens, ceremonies, and floral arrangements for their classic beauty.",
-        imageRes = R.drawable.lili
+        title = "LEMPAR LEMBING",
+        description = "Javelin throw is a track and field event where athletes throw a long, spear-like implement called a javelin as far as possible. The throw requires strength, speed, technique, and coordination. Competitors run within a designated runway to gain momentum before releasing the javelin. It is an Olympic sport and is part of athletics competitions worldwide.",
+        imageRes = R.drawable.lemparlembing
     ),
     WellnessTask(
         day = 17,
-        title = "BUNGA SEPATU",
-        description = "Hibiscus, also known as the shoe flower, is a bright tropical bloom with large, colorful petals and a prominent center. It symbolizes beauty, charm, and delicate strength. Common in warm climates, hibiscus flowers are admired for their vibrant and eye-catching appearance.",
-        imageRes = R.drawable.sepatu
+        title = "LOMPAT JAUH",
+        description = "Long jump is a track and field event where athletes sprint along a runway and jump as far as possible into a sandpit from a take-off board. The event requires speed, strength, coordination, and proper jumping technique. Long jump is an Olympic sport and is a key part of athletics competitions worldwide.",
+        imageRes = R.drawable.lompatjauh
     ),
     WellnessTask(
         day = 18,
-        title = "BUNGA KERTAS",
-        description = "Bougainvillea, or paper flower, is a vibrant tropical plant known for its colorful, papery bracts surrounding tiny white blooms. It symbolizes passion, liveliness, and resilience. Popular in warm climates, bougainvillea is admired for its bright, eye-catching beauty.",
-        imageRes = R.drawable.kertas
+        title = "LOMPAT TINGGI",
+        description = "High jump is a track and field event where athletes attempt to jump over a horizontal bar at the greatest possible height without knocking it down. The event requires speed, strength, agility, and proper technique. High jump is an Olympic sport and is a key part of athletics competitions worldwide.",
+        imageRes = R.drawable.lompattinggi
     ),
     WellnessTask(
         day = 19,
-        title = "BUNGA MAGNOLIA",
-        description = "Magnolia is a beautiful flowering plant known for its large, elegant blossoms and sweet fragrance. Its petals are thick and silky, often appearing in shades of white, pink, or purple. Magnolias symbolize purity, dignity, and natural beauty, making them a timeless favorite in gardens and floral designs.",
-        imageRes = R.drawable.magnolia
+        title = "MENDAKI",
+        description = "Mountain climbing is an outdoor sport and activity that involves ascending mountains or steep terrains. It requires physical strength, endurance, balance, and mental focus. Climbers use equipment such as ropes, harnesses, and climbing shoes to ensure safety while navigating rocks and cliffs. Mountain climbing can be recreational, adventurous, or competitive and is practiced worldwide.",
+        imageRes = R.drawable.mendaki
     ),
     WellnessTask(
         day = 20,
-        title = "BUNGA CAMELLIA",
-        description = "Camellia is a charming flowering plant known for its perfectly layered petals and glossy, dark green leaves. Blooming in shades of red, pink, and white, camellias symbolize love, admiration, and elegance. Their delicate, rose-like flowers make them a popular choice in gardens and ornamental landscapes.",
-        imageRes = R.drawable.camellia
+        title = "PANAHAN",
+        description = "Archery is a sport in which athletes use a bow to shoot arrows at a target, aiming for accuracy and precision. The goal is to hit the center of the target to score the highest points. Archery requires focus, steady hands, concentration, and control. It is practiced both recreationally and competitively and is also an Olympic sport.",
+        imageRes = R.drawable.panahan
     ),
     WellnessTask(
         day = 21,
-        title = "BUNGA AZALEA",
-        description = "Azalea is a vibrant flowering shrub known for its abundant, colorful blooms that appear in spring. Its flowers come in shades of pink, red, white, purple, and orange, creating a striking display. Azaleas symbolize passion, elegance, and temperance. Their lush blossoms and graceful form make them a favorite in ornamental gardens.",
-        imageRes = R.drawable.azalea
+        title = "PENCAK SILAT",
+        description = "Pencak Silat is a traditional Indonesian martial art that combines self-defense techniques, strikes, kicks, throws, and joint locks. It emphasizes agility, balance, discipline, and mental focus. Practitioners, called silat athletes, also perform artistic forms called jurus. Pencak Silat is practiced both for competition and cultural performance and is recognized in international martial arts tournaments.",
+        imageRes = R.drawable.pencaksilat
     ),
     WellnessTask(
         day = 22,
-        title = "BUNGA HYDRANGEA",
-        description = "Hydrangea is a lush flowering plant known for its large, rounded clusters of delicate blooms. The flowers come in shades of blue, pink, white, and purple, often changing color based on the soil’s acidity. Hydrangeas symbolize gratitude, grace, and heartfelt emotions. Their full, elegant blossoms make them popular in gardens and floral arrangements.",
-        imageRes = R.drawable.hydrangea
+        title = "RENANG",
+        description = "Swimming is a water sport in which athletes move through water using various strokes such as freestyle, breaststroke, backstroke, and butterfly. It requires strength, endurance, coordination, and proper technique. Swimming is practiced for recreation, fitness, and competition and is an Olympic sport featured in races of different distances.",
+        imageRes = R.drawable.renang
     ),
     WellnessTask(
         day = 23,
-        title = "BUNGA POPPY",
-        description = "Poppy is a delicate flowering plant known for its bright, papery petals and striking black center. Commonly found in shades of red, orange, pink, and white, poppies symbolize remembrance, peace, and consolation. Their lightweight blooms and graceful form make them a captivating sight in fields and gardens.",
-        imageRes = R.drawable.poppy
+        title = "RUGBY",
+        description = "Rugby is a team sport played by two teams trying to carry, pass, or kick an oval ball to score points by touching it down in the opponent’s goal area or kicking it through goalposts. The game requires strength, speed, teamwork, and strategy. Rugby has several variations, including rugby union and rugby league, and is played internationally, including in the Rugby World Cup.",
+        imageRes = R.drawable.rugby
     ),
     WellnessTask(
         day = 24,
-        title = "BUNGA FREESIA",
-        description = "Freesia is a fragrant flowering plant known for its graceful, trumpet-shaped blooms that grow along a single arching stem. Available in vibrant shades of yellow, white, pink, red, and purple, freesias symbolize purity, friendship, and trust. Their sweet scent and elegant form make them a popular choice in bouquets and floral arrangements.",
-        imageRes = R.drawable.fressia
+        title = "SELANCAR",
+        description = "Surfing is a water sport in which athletes ride on the face of moving waves using a surfboard. It requires balance, strength, agility, and the ability to read the waves. Surfing can be practiced for recreation, fitness, or competition and is popular in coastal areas around the world. It is also an Olympic sport.",
+        imageRes = R.drawable.selancar
     ),
     WellnessTask(
         day = 25,
-        title = "BUNGA GLADIOL",
-        description = "Gladiolus is a tall, striking flowering plant known for its long spikes lined with funnel-shaped blooms. Available in a wide range of colors—such as red, pink, yellow, white, and purple—gladiolus symbolizes strength, honor, and remembrance. Its bold and elegant form makes it a standout in gardens and floral arrangements.",
-        imageRes = R.drawable.gladiol
+        title = "SEPAK BOLA",
+        description = "Soccer, also known as football, is a team sport played by two teams of eleven players each. The objective is to score goals by kicking a ball into the opponent’s net while defending your own. Soccer requires skills such as passing, dribbling, shooting, teamwork, and stamina. It is the most popular sport worldwide and is featured in competitions like the FIFA World Cup and the Olympics.",
+        imageRes = R.drawable.sepakbola
     ),
     WellnessTask(
         day = 26,
-        title = "BUNGA IRIS",
-        description = "Iris is an elegant flowering plant known for its unique, ruffled petals and vibrant colors, often appearing in shades of purple, blue, yellow, and white. Named after the Greek goddess of the rainbow, irises symbolize hope, wisdom, and courage. Their striking beauty and distinctive form make them a beloved feature in gardens and floral designs.",
-        imageRes = R.drawable.iris
+        title = "SKATEBOARD",
+        description = "Skateboarding is a sport in which athletes ride and perform tricks on a skateboard. It requires balance, agility, coordination, and creativity. Skateboarding can be practiced on streets, skate parks, or ramps and includes tricks like ollies, flips, and grinds. It is both a recreational activity and a competitive sport, and it is now included in the Olympic Games.",
+        imageRes = R.drawable.skateboard
     ),
     WellnessTask(
         day = 27,
-        title = "BUNGA MELATI BELANDA",
-        description = "Dutch Jasmine is a charming flowering vine known for its small, star-shaped white blossoms and gentle fragrance. The plant grows vigorously and is often used as an ornamental climber in gardens. Symbolizing purity and simplicity, Dutch Jasmine adds a soft, elegant touch to any landscape with its delicate flowers and lush green foliage.",
-        imageRes = R.drawable.mawar
+        title = "TAEKWONDO",
+        description = "Taekwondo is a Korean martial art and combat sport that focuses on high, fast kicks, punches, and defensive techniques. It emphasizes discipline, agility, strength, and precision. Taekwondo practitioners, called taekwondoin, also perform forms called poomsae to demonstrate technique and control. It is practiced worldwide for self-defense, fitness, and competition, and it is an Olympic sport.",
+        imageRes = R.drawable.taekwondo
     ),
     WellnessTask(
         day = 28,
-        title = "BUNGA MARIGOLD",
-        description = "Marigold is a bright, cheerful flowering plant known for its vibrant orange and yellow blooms. With its soft, ruffled petals and strong, earthy scent, marigold symbolizes warmth, creativity, and positive energy. Often used in gardens and ceremonies, its bold colors make it a standout flower in any setting.",
-        imageRes = R.drawable.marigold
+        title = "TENIS",
+        description = "Tennis is a racket sport played either between two players (singles) or two teams of two players each (doubles). The objective is to hit a ball over a net into the opponent’s court so that they cannot return it. Tennis requires agility, speed, coordination, and strategy. It is played on different surfaces like grass, clay, or hard courts and is featured in major tournaments such as Wimbledon and the Olympics.",
+        imageRes = R.drawable.tenis
     ),
     WellnessTask(
         day = 29,
-        title = "BUNGA FORGET ME NOT",
-        description = "Forget-me-not is a delicate flowering plant known for its tiny, sky-blue petals and bright yellow centers. Despite their small size, these blooms carry a deep meaning—symbolizing remembrance, loyalty, and enduring love. Their soft, charming appearance makes them a sentimental favorite in gardens and bouquets.",
-        imageRes = R.drawable.fmn
+        title = "TENIS MEJA",
+        description = "Table tennis, also known as ping pong, is a sport played by two players (singles) or four players (doubles). The game involves hitting a lightweight ball back and forth across a table using small paddles, aiming to make the opponent miss the ball. Table tennis requires quick reflexes, agility, precision, and hand-eye coordination. It is played recreationally and competitively and is also an Olympic sport.",
+        imageRes = R.drawable.tenismeja
     ),
     WellnessTask(
         day = 30,
-        title = "BUNGA GERANIUM",
-        description = "Geranium is an ornamental flower known for its bright, vibrant petals and subtle fragrance. The plant has uniquely scented leaves and grows in neat clusters. Its colors range from red and pink to purple and white, making it a popular choice for gardens and hanging pots. Geraniums are also heat-tolerant and easy to care for, perfect for beginners.",
-        imageRes = R.drawable.geranium
+        title = "TINJU",
+        description = "Boxing is a combat sport in which two athletes fight using their fists while wearing gloves. The objective is to score points by landing punches on the opponent or to win by knockout. Boxing requires strength, speed, agility, endurance, and strategy. It is practiced worldwide and is an Olympic sport.",
+        imageRes = R.drawable.tinju
     )
 )
 
